@@ -1,0 +1,9 @@
+# 安装片段：复制以下内容，追加到你的部署 profile 的 cordis.patch.yml
+# （Web 部署通常是 <dsh 部署目录>/profiles/web/cordis.patch.yml；若该文件不存在就新建）
+#
+# 前提：dsh-skin-center 已安装为部署依赖（npm i dsh-skin-center，
+# 或本地路径 npm i file:../dsh-skin-center，或发布后直接按包名安装）。
+
+- insert:
+    - id: skin-center
+      name: 'dsh-skin-center'
